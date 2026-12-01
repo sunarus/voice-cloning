@@ -1,0 +1,5 @@
+name: "voice-cloning"
+title: "Voice Cloning"
+description: "Clone a person's voice from a short audio sample with Chatterbox TTS (zero-shot, open-source, CPU) and make it say any text; keep a reusable voice database of reference clips, styles, and test samples."
+category: "Work and knowledge"
+include_in_prompt: true
